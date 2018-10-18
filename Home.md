@@ -1,3 +1,3 @@
 Welcome
 
-cTrader Alert Popup is a .Net framewrok library for showing alert popup on your cTrader indicators and cBots.
+cTrader Alert Popup is a .Net framework library for showing an alert popup on your cTrader indicators and cBots.
