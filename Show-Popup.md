@@ -16,7 +16,7 @@ And you will see this:
 
 The user will be able to change the popup theme and accent.
 
-**Full Working Indicator Sample**
+**Indicator Sample**
 
 ```c#
 
@@ -50,6 +50,8 @@ namespace cAlgo
 }
 
 ```
+
+**cBot Sample**
 
 ```c#
 
