@@ -33,7 +33,6 @@ namespace cAlgo
 
         protected override void Initialize()
         {
-            cAlgo.API.Alert.Types.Configuration.Tracer = Print;
         }
 
         public override void Calculate(int index)
@@ -46,6 +45,51 @@ namespace cAlgo
 
                 Notifications.ShowPopup(MarketSeries.TimeFrame, Symbol, Symbol.Bid, "AlertTest Indicator", tradeType, "No comment", Server.Time);
             }
+        }
+    }
+}
+
+```
+
+```c#
+
+using cAlgo.API;
+using cAlgo.API.Alert;
+using System;
+
+namespace cAlgo.Robots
+{
+    [Robot(TimeZone = TimeZones.UTC, AccessRights = AccessRights.FullAccess)]
+    public class AlertTester : Robot
+    {
+        private int _barIndex;
+
+        protected override void OnStart()
+        {
+        }
+
+        protected override void OnTick()
+        {
+            // Put your core logic here
+        }
+
+        protected override void OnBar()
+        {
+            int index = MarketSeries.Close.Count - 1;
+
+            if (_barIndex != index)
+            {
+                _barIndex = index;
+
+                TradeType tradeType = MarketSeries.Close[index - 1] > MarketSeries.Open[index - 1] ? TradeType.Buy : TradeType.Sell;
+
+                Notifications.ShowPopup(MarketSeries.TimeFrame, Symbol, Symbol.Bid, "AlertTest cBot", tradeType, "No comment", Server.Time);
+            }
+        }
+
+        protected override void OnStop()
+        {
+            // Put your deinitialization logic here
         }
     }
 }
