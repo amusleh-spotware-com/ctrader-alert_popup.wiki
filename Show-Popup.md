@@ -6,6 +6,12 @@ After you installed the library on your cTrader indicator/cBot you will be able 
 
 Then call the "ShowPopup" method on your code:
 
-``Notifications.ShowPopup(MarketSeries.TimeFrame, Symbol, Symbol.Bid, "AlertTest Indicator", tradeType, "No comment", Server.Time);``
+``Notifications.ShowPopup(MarketSeries.TimeFrame, Symbol, Symbol.Bid, "AlertTest Indicator", TradeType.Sell, "No comment", Server.Time);``
 
-You don't have to care about time zone, the user will be able to set the time zone on popup settings.
+You don't have to care about the time zone, the user will be able to set the time zone on popup settings.
+
+And you will see this:
+
+![cTrader Alert Popup](https://www.algodeveloper.com/wp-content/uploads/github/ctrader_alert_popup_5.png)
+
+The user will be able to change the popup theme and accent.
