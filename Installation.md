@@ -1,4 +1,4 @@
-**NuGet**
+**NuGet (Recommended)**
 
 Open your indicator/cBot with Visual Studio:
 
