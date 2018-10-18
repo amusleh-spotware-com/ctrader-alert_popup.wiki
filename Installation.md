@@ -16,6 +16,8 @@ Click "Install" and wait for it to finish the installation, for installing it fr
 
 `Install-Package cAlgo.API.Alert`
 
+Installing via NuGet is recommended as you will be able to easily update/remove the installed package.
+
 **Manually**
 
 In case you don't have Visual Studio you can install it on your indicator/cBot manually just by referencing the DLL files,
