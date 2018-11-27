@@ -1,3 +1,12 @@
+**Changing Indicator/cBot Access Rights**
+
+To be able to access external libraries via your cTrader indicator/cBot you must set the access right to full access:
+
+```c#
+    [Robot(TimeZone = TimeZones.UTC, AccessRights = AccessRights.FullAccess)]
+    public class AlertTester : Robot
+```
+
 **NuGet (Recommended)**
 
 Open your indicator/cBot with Visual Studio:
