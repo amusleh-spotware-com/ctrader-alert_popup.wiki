@@ -7,7 +7,7 @@ To be able to access external libraries via your cTrader indicator/cBot you must
     public class AlertTester : Robot
 ```
 
-**NuGet (Recommended)**
+**NuGet**
 
 Open your indicator/cBot with Visual Studio:
 
