@@ -57,6 +57,7 @@ namespace cAlgo
 
 using cAlgo.API;
 using cAlgo.API.Alert;
+using cAlgo.API.Alert.Utility;
 using System;
 
 namespace cAlgo.Robots
@@ -68,6 +69,8 @@ namespace cAlgo.Robots
 
         protected override void OnStart()
         {
+            // Optional, if you want to see the alert library logs on cTrader logs tab then set this
+            Logger.Tracer = Print;
         }
 
         protected override void OnTick()
