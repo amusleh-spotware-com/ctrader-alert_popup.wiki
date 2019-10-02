@@ -21,6 +21,7 @@ The user will be able to change the popup theme and accent.
 using cAlgo.API;
 using cAlgo.API.Alert;
 using System;
+using cAlgo.API.Alert.Utility;
 
 namespace cAlgo
 {
@@ -31,6 +32,9 @@ namespace cAlgo
 
         protected override void Initialize()
         {
+            // Setting this allows you to see the alert library error messages on the cTrader logs
+            // It's optional
+            Logger.Tracer = Print;
         }
 
         public override void Calculate(int index)
@@ -41,11 +45,12 @@ namespace cAlgo
 
                 TradeType tradeType = MarketSeries.Close[index - 1] > MarketSeries.Open[index - 1] ? TradeType.Buy : TradeType.Sell;
 
-                Notifications.ShowPopup(MarketSeries.TimeFrame, Symbol, Symbol.Bid, "AlertTest Indicator", tradeType, "No comment", Server.Time);
+                Notifications.ShowPopup(MarketSeries.TimeFrame, Symbol, tradeType, "AlertTest Indicator", Symbol.Bid, "No comment", Server.Time);
             }
         }
     }
 }
+
 
 ```
 
