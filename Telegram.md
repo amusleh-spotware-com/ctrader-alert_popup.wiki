@@ -40,6 +40,8 @@ To use the bot on alert popup you have to first create a conversation with your 
 
 ![Adding Telegram Conversation to Alert Popup](https://www.algodeveloper.com/wp-content/uploads/github/ctrader_alert_popup_20.png)
 
+If you are trying to send the alerts to your own Telegram account then you have to use your Telegram ID on popup settings "Username/Channel Title" field.
+
 5.And Alert:
 
 ![Telegram Alert](https://www.algodeveloper.com/wp-content/uploads/github/ctrader_alert_popup_21.png)
