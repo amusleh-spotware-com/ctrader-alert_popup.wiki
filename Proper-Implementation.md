@@ -44,3 +44,7 @@ namespace cAlgo
 As you can see on the code I have used "IsLastBar" to avoid calling "ShowPopup" on historical bars, calling the "ShowPopup" without checking for "IsLastBar" most probably will crash your platform.
 
 For cBots you have to find solutions based on your own scenario, like checking the last time you called "ShowPopup".
+
+**Always use latest version**
+
+We continuously release new versions that contain bug fixes, tweaks, and sometimes new features, you can easily update to latest available version from Nuget package manager.
