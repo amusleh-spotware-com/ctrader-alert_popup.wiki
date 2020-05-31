@@ -1,6 +1,6 @@
 **Changing Indicator/cBot Access Rights**
 
-To be able to access external libraries via your cTrader indicator/cBot you must set the access right to full access:
+In order to be able to access external libraries via your cTrader indicator/cBot, you must set the access right to full access:
 
 ```c#
     [Robot(TimeZone = TimeZones.UTC, AccessRights = AccessRights.FullAccess)]
@@ -21,8 +21,8 @@ Now go to NuGet package manager and search for "cAlgo.API.Alert":
 
 ![cTrader Indicator/cBot NuGet Package Manager](https://www.algodeveloper.com/wp-content/uploads/github/ctrader_alert_popup_2.png)
 
-Click "Install" and wait for it to finish the installation, for installing it from NuGet Package Manager Console use this command:
+Click "Install" and wait for it to finish the installation; if installing from the NuGet Package Manager Console use this command:
 
 `Install-Package cAlgo.API.Alert`
 
-Installing via NuGet is recommended as you will be able to easily update/remove the installed package.
+Installing via NuGet is recommended as it will enable you to easily update/remove the installed package.
