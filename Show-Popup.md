@@ -1,18 +1,18 @@
 **Trigger First Alert**
 
-After you installed the library on your cTrader indicator/cBot you will be able to show the popup by calling "Notifications.ShowPopup" method but before that, you have to first change the "AccessRights" of your indicator/cBot to "AccessRights.FullAccess" and then add the "cAlgo.API.Alert" using on top of your indicator/cBot code:
+After you have installed the library on your cTrader indicator/cBot, you will be able to show the pop-up by calling the "Notifications.ShowPopup" method. However, before that, you must first change the "AccessRights" of your indicator/cBot to "AccessRights.FullAccess" and then add the "cAlgo.API.Alert" using it on top of your indicator/cBot code:
 
 `using cAlgo.API.Alert;`
 
-Then call the "ShowPopup" method on your code:
+After this step call the "ShowPopup" method on your code:
 
 ``Notifications.ShowPopup();``
 
-And you will see this:
+You will then see this:
 
 ![cTrader Alert Popup](https://www.algodeveloper.com/wp-content/uploads/github/ctrader_alert_popup_5.png)
 
-The user will be able to change the popup theme and accent.
+The user will be able to change the pop-up theme and accent.
 
 **Indicator Sample**
 
@@ -104,6 +104,6 @@ namespace cAlgo.Robots
 
 ```
 
-You don't have to care about the alert time zone, the user will be able to set the time zone on popup settings.
+You do not have to worry about the alert time zone; the user will be able to set the time zone in the pop-up settings.
 
-There are several other overloads of ShowPopup method that you can use based on your needs.
+There are several other overloads of the ShowPopup method that can be used according to your requirements.
