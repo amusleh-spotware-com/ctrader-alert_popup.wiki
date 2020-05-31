@@ -1,7 +1,7 @@
-The cTrader Alert Popup library is open source under MIT license, you can use it for anything you want to and change it based on your needs.
+The cTrader Alert Pop-up library is an open source under the MIT license. It can be used for a multitude of purposes and altered according to your needs.
 
-** How I can Contribute **
+** How Can I Contribute? **
 
-If you found any bug please open an issue on Github, or if you have any suggestion please open a PR.
+If you find any bug, please open an issue discussion on Github, or if you have any other suggestions please open a PR.
 
-Any kind of contribution will help us improve it and help the cTrader community.
+Any form of contribution will aid us in making improvements and help the cTrader community.
