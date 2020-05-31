@@ -1,12 +1,12 @@
 **Install it via Nuget**
 
-I strongly recommend you to use Nuget for installation, it makes your life much easier and allows you to easily update/remove it.
+I strongly recommend that you use Nuget for installation, it will make your life much easier and it allows you to easily update/remove it.
 
 **Avoid Calling ShowPopup Continuously**
 
-To implement the alert popup on your cBot/indicator properly you have to be sure to not call the "ShowPopup" method continuously several times, as it will cause your cTrader platform to crash, to avoid the situation you can use several methods to check before calling the "ShowPopup" method.
+To implement the alert popup on your cBot/indicator properly, ensure to not call the "ShowPopup" method continuously several times as it will cause your cTrader platform to crash. To avoid this situation you can use several methods to check this before calling the "ShowPopup" method.
 
-If you are using it on your indicator, you can use the bar index and "IsLastBar" property to check if you have called the "ShowPopup" previously for that bar or not, if not then you can call the ShowPopup, example:
+If you are using it on your indicator, you can use the bar index and the "IsLastBar" property to check if you have called the "ShowPopup" previously for that bar or not. If not, then you can call the "ShowPopup". Example:
 
 ```c#
 
@@ -41,10 +41,10 @@ namespace cAlgo
 
 ```
 
-As you can see on the code I have used "IsLastBar" to avoid calling "ShowPopup" on historical bars, calling the "ShowPopup" without checking for "IsLastBar" most probably will crash your platform.
+As you can see on the code I have used "IsLastBar" to avoid calling "ShowPopup" on previously used bars. Calling the "ShowPopup" without checking for "IsLastBar" will most probably result in your platform crashing.
 
 For cBots you have to find solutions based on your own scenario, like checking the last time you called "ShowPopup".
 
 **Always use latest version**
 
-We continuously release new versions that contain bug fixes, tweaks, and sometimes new features, you can easily update to latest available version from Nuget package manager.
+We continuously release new versions that contain bug fixes, tweaks, and sometimes new features. You can easily update to the latest available version from Nuget package manager.
