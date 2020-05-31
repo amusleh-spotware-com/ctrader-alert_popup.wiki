@@ -1,6 +1,6 @@
-The Alert popup has a configuration class that allows you to change some basic things like alerts and settings file paths, window title, and logging method.
+The Alert pop-up has a configuration class that allows for changes to some basic features like alerts and settings file paths, the window title, and logging method.
 
-Use your indicator "Initialize" or cBot "OnStart" method to change the configuration:
+Use your indicator "Initialize" or the cBot "OnStart" method to change the configuration:
 
 ```c#
 
